@@ -1,7 +1,7 @@
 import math
 import random
 
-N = 1000 # sample size, lifts accuracy of computation
+N = 100 # sample size, lifts accuracy of computation
 FILENAME = "results.txt"
 
 def main():
